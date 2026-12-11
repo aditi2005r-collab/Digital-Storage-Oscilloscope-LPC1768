@@ -1,12 +1,10 @@
-# Digital-Storage-Oscilloscope-LPC1768
-ARM Cortex-M3 based Digital Storage Oscilloscope using NXP LPC1768, featuring 12-bit ADC signal acquisition, LCD interfacing, UART communication, and real-time waveform visualization using Python.
-# Digital Storage Oscilloscope Using ARM LPC1768
+ # Digital Storage Oscilloscope Using ARM LPC1768
 
 ## Project Overview
 
 An embedded systems mini-project focused on the design and implementation of a low-frequency Digital Storage Oscilloscope (DSO) using the NXP LPC1768 ARM Cortex-M3 microcontroller.
 
-The system acquires analog signals, converts them into digital samples, stores the captured data, displays voltage parameters on an LCD, and transfers samples to a computer for waveform visualization using Python.
+The system acquires analog signals, converts them into digital samples, stores captured data, displays voltage parameters on an LCD, and transfers samples to a computer for waveform visualization using Python.
 
 ## Objectives
 
@@ -20,7 +18,6 @@ The system acquires analog signals, converts them into digital samples, stores t
 ## Hardware Components
 
 - mbed NXP LPC1768 microcontroller
-- ARM Cortex-M3 processor
 - 16x2 LCD display
 - Signal conditioning circuit
 - Function generator
@@ -40,16 +37,11 @@ The system acquires analog signals, converts them into digital samples, stores t
 
 ## System Architecture
 
-Analog Input
-→ Signal Conditioning
-→ LPC1768 ADC
-→ Sample Storage
-→ UART Communication
-→ Python Waveform Visualization
+Analog Input → Signal Conditioning → LPC1768 ADC → Sample Storage → UART Communication → Python Waveform Visualization
 
-## Block Diagram
+## Signal Conditioning Diagram
 
-![System Block Diagram](block-diagram.png)
+![Signal Conditioning Diagram](BLOCK_DIAGRAM.png)
 
 ## Working Principle
 
@@ -57,15 +49,17 @@ Analog Input
 2. The 12-bit ADC converts the analog signal into digital values.
 3. Captured samples are stored in a memory buffer.
 4. Voltage parameters are calculated and displayed on the LCD.
-5. The captured samples are transferred to a computer through serial communication.
+5. Captured samples are transferred to a computer through UART communication.
 6. Python processes the received samples and reconstructs the waveform.
 
 ## ADC Configuration
 
-- ADC Resolution: 12-bit
-- ADC Channel: AD0.0
-- Input Pin: P0.23
-- Reference Voltage: 3.3 V
+| Parameter | Specification |
+|---|---|
+| ADC Resolution | 12-bit |
+| ADC Channel | AD0.0 |
+| Input Pin | P0.23 |
+| Reference Voltage | 3.3 V |
 
 Voltage conversion:
 
@@ -77,13 +71,14 @@ Vpp = Vmax - Vmin
 
 ## Hardware Implementation
 
-![Hardware Setup](hardware-setup.png)
+![Hardware Setup](HARDWARE-SETUP.png)
 
 ## Experimental Results
 
 | Parameter | Reported Value |
 |---|---|
 | Microcontroller | LPC1768 |
+| Processor | ARM Cortex-M3 |
 | ADC Resolution | 12-bit |
 | Captured Samples | 1000 |
 | UART Baud Rate | 115200 |
@@ -94,7 +89,9 @@ Vpp = Vmax - Vmin
 
 ## Experimental Waveform
 
-![Waveform Output](waveform-output.png)
+![Waveform Output](OUTPUT_WAVEFORM.png)
+
+The experimental waveform was captured using the LPC1768 microcontroller and visualized in Jupyter Notebook using Python and Matplotlib.
 
 ## Limitations
 
@@ -107,10 +104,11 @@ Vpp = Vmax - Vmin
 
 - ARM Cortex-M3 architecture
 - Embedded systems development
+- Embedded C programming
 - ADC interfacing
 - GPIO and LCD interfacing
 - Timer and interrupt concepts
-- Serial communication
+- UART serial communication
 - Digital signal acquisition
 - Python data visualization
 - Hardware debugging
@@ -126,16 +124,15 @@ Vpp = Vmax - Vmin
 
 ## Project Documentation
 
-[View Project Report](project-report.pdf)
-
-[View Project Presentation](DSO_LPC1768_Presentation.pptx)
+[View Complete Project Report](DSO_REPORT.docx)
 
 ## Source Code Availability
 
 This repository currently contains project documentation,
 hardware photographs and experimental results.
-The complete firmware and Python source files are
-not currently included.
+
+The complete embedded C firmware and Python source files
+are not currently included.
 
 ## References
 
